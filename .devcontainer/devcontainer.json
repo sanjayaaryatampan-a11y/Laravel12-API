@@ -1,0 +1,8 @@
+{
+  "name": "Laravel PHP 8.2",
+  "image": "mcr.microsoft.com/devcontainers/php:8.2",
+  "features": {
+    "ghcr.io/devcontainers/features/composer:1": {}
+  },
+  "forwardPorts": [8000]
+}
